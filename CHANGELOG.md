@@ -1,3 +1,7 @@
+## 0.10.37 (17/12/2026)
+### Enhancement
+* Upgraded Freshchat iOS SDK to 6.5.3.
+
 ## 0.10.36 (09/10/2026)
 ### Enhancement
 * Upgraded Freshchat Android SDK to 6.5.15.
